@@ -12,13 +12,13 @@
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:'Plus Jakarta Sans','Cairo',system-ui,sans-serif;background:var(--bg);color:var(--text);
        min-height:100vh;display:flex;justify-content:center}
-  main{width:100%;max-width:440px;padding:80px 20px 40px;display:flex;flex-direction:column;align-items:center}
-  .logo{width:150px;height:150px;padding:10px;border-radius:50%;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.08);
+  main{width:100%;min-height:100vh;min-height:100dvh;max-width:440px;padding:36px 20px 24px;display:flex;flex-direction:column;align-items:center}
+  .logo{margin-top:auto;width:150px;height:150px;padding:10px;border-radius:50%;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.08);
         display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:48px;font-weight:700;color:var(--btn)}
   .logo img{width:100%;height:100%;object-fit:contain}
-  h1{font-size:30px;font-weight:700;margin-top:36px}
-  .tagline{color:var(--muted);font-size:17px;margin-top:12px;font-family:'Cairo',sans-serif}
-  .links{width:100%;margin-top:44px;display:flex;flex-direction:column;gap:16px}
+  h1{font-size:30px;font-weight:700;margin-top:16px}
+  .tagline{color:var(--muted);font-size:17px;margin-top:4px;font-family:'Cairo',sans-serif}
+  .links{width:100%;margin-top:28px;display:flex;flex-direction:column;gap:16px}
   .links a{position:relative;display:flex;align-items:center;justify-content:center;height:68px;border-radius:34px;
            background:var(--btn);color:#fff;text-decoration:none;font-size:19px;font-weight:600;transition:transform .15s,filter .15s}
   .links a:active{transform:scale(.98)}
@@ -26,7 +26,7 @@
   .icon{position:absolute;left:8px;top:8px;width:52px;height:52px;border-radius:50%;background:var(--btn-dark);
         display:flex;align-items:center;justify-content:center}
   .icon svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-  footer{margin-top:auto;padding-top:70px;color:#aaa;font-size:14px}
+  footer{margin-top:auto;padding-top:32px;color:#aaa;font-size:14px}
 </style>
 </head>
 <body>
